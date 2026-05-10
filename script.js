@@ -19,6 +19,12 @@ const FOTOS_CONFIG = {
     "vo-dina/foto3.jpg",
     "vo-dina/foto4.jpg",
   ],
+  "vo-naira": [
+    "vo-naira/foto1.jpg",
+    "vo-naira/foto2.jpg",
+    "vo-naira/foto3.jpg",
+    "vo-naira/foto4.jpg",
+  ],
   "ana-claudia": [
     "ana-claudia/foto1.jpg",
     "ana-claudia/foto2.jpg",
@@ -175,6 +181,13 @@ const FOTOS_CONFIG = {
     "geral/IMG-20260509-WA0093.jpg",
     "geral/Screenshot_20260509_203110_Instagram.jpg",
     "geral/Screenshot_20260509_203129_Instagram.jpg",
+    "foto (1).jpg",
+    "foto (2).jpg",
+    "foto (3).jpg",
+    "foto (4).jpg",
+    "foto (5).jpg",
+    "foto (6).jpg",
+    "foto (7).jpg",
   ],
 };
 
@@ -662,21 +675,32 @@ function initSlideshow() {
   });
 
   let _swipeX = 0;
-  ss.el.addEventListener("touchstart", (e) => {
-    _swipeX = e.touches[0].clientX;
-  }, { passive: true });
-  ss.el.addEventListener("touchend", (e) => {
-    const dx = e.changedTouches[0].clientX - _swipeX;
-    if (Math.abs(dx) < 40) return;
-    clearTimeout(ss.timer);
-    if (dx < 0) {
-      if (ss.current >= ss.photos.length - 1) { ssClose(); return; }
-      ssShow(ss.current + 1);
-    } else {
-      ssShow(ss.current - 1);
-    }
-    if (ss.playing) ssSchedule();
-  }, { passive: true });
+  ss.el.addEventListener(
+    "touchstart",
+    (e) => {
+      _swipeX = e.touches[0].clientX;
+    },
+    { passive: true },
+  );
+  ss.el.addEventListener(
+    "touchend",
+    (e) => {
+      const dx = e.changedTouches[0].clientX - _swipeX;
+      if (Math.abs(dx) < 40) return;
+      clearTimeout(ss.timer);
+      if (dx < 0) {
+        if (ss.current >= ss.photos.length - 1) {
+          ssClose();
+          return;
+        }
+        ssShow(ss.current + 1);
+      } else {
+        ssShow(ss.current - 1);
+      }
+      if (ss.playing) ssSchedule();
+    },
+    { passive: true },
+  );
 }
 
 /* ─────────────────────────────────────────
