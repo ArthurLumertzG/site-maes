@@ -11,20 +11,28 @@
     />
   </head>
   <body>
-
     <!-- ── NAVEGAÇÃO FIXA ── -->
     <nav class="sticky-nav" id="main-nav">
       <div class="nav-inner">
         <a href="#hero" class="nav-home" aria-label="Início">♥</a>
         <div class="nav-links" id="nav-links">
-          <a href="#clair">Vó Clair</a>
-          <a href="#ana">Ana</a>
+          <a href="#vo-clair">Vó Clair</a>
+          <a href="#vo-dina">Vó Dina</a>
+          <a href="#ana-claudia">Ana Claudia</a>
           <a href="#leticia">Letícia</a>
           <a href="#patricia">Patrícia</a>
           <a href="#simone">Simone</a>
           <a href="#uniao">Nossa União</a>
+          <a href="#galeria">Galeria</a>
         </div>
-        <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menu" aria-expanded="false">☰</button>
+        <button
+          class="nav-toggle"
+          id="nav-toggle"
+          aria-label="Abrir menu"
+          aria-expanded="false"
+        >
+          ☰
+        </button>
       </div>
     </nav>
 
@@ -33,31 +41,31 @@
       <div class="hero-bg"></div>
       <div class="hero-content reveal">
         <p class="hero-eyebrow">Dia das Mães · 2026</p>
-        <h1>Os Pilares da<br>Nossa Família</h1>
+        <h1>Os Pilares da<br />Nossa Família</h1>
         <p class="hero-subtitle">
-          Cinco mulheres. Cinco histórias de amor, força e dedicação.<br>
+          Seis mulheres. Seis histórias de amor, força e dedicação.<br />
           Escritas para sempre no coração de todos nós.
         </p>
         <div class="hero-names">
           <span>Vó Clair</span><span class="hero-sep">✦</span>
-          <span>Ana</span><span class="hero-sep">✦</span>
+          <span>Vó Dina</span><span class="hero-sep">✦</span>
+          <span>Ana Claudia</span><span class="hero-sep">✦</span>
           <span>Letícia</span><span class="hero-sep">✦</span>
           <span>Patrícia</span><span class="hero-sep">✦</span>
           <span>Simone</span>
         </div>
-        <a href="#clair" class="hero-cta">Abrir o Álbum</a>
+        <a href="#vo-clair" class="hero-cta">Abrir o Álbum</a>
       </div>
     </header>
 
     <main>
-
       <!-- ══════════════════════════════════
            VÓ CLAIR — MATRIARCA
       ══════════════════════════════════ -->
       <section
-        id="clair"
+        id="vo-clair"
         class="tribute-section"
-        style="--accent:#C9A84C; --accent-light:#F0E0A0; --accent-bg:#FDFAF0;"
+        style="--accent: #c9a84c; --accent-light: #f0e0a0; --accent-bg: #fdfaf0"
       >
         <div class="section-ribbon">A Matriarca</div>
         <div class="container">
@@ -65,30 +73,34 @@
             <div class="tribute-text">
               <p class="chapter-label">Capítulo I</p>
               <h2>Vó Clair</h2>
-              <div class="recados">
-                <!-- Adicione um .recado-card por filho/neto -->
-                <div class="recado-card">
-                  <p class="recado-text">Escreva aqui o recado para a Vó Clair.</p>
-                  <p class="recado-author">— Nome do filho / neto</p>
-                </div>
-              </div>
             </div>
-            <div class="tribute-gallery">
-              <!-- Substitua os placeholders por: <img src="clair1.jpg" alt="..."> -->
+            <div class="tribute-gallery" data-person="vo-clair">
               <div class="polaroid rotate-neg">
-                <div class="polaroid-img" style="background:linear-gradient(135deg,#F5EDCC,#E0D4A8)"><!-- clair1.jpg --></div>
-                <p class="polaroid-caption">Na cozinha com amor</p>
+                <div
+                  class="polaroid-img"
+                  style="background: linear-gradient(135deg, #f5edcc, #e0d4a8)"
+                ></div>
+                <p class="polaroid-caption">Amor</p>
               </div>
               <div class="polaroid rotate-pos">
-                <div class="polaroid-img" style="background:linear-gradient(135deg,#EEE0B8,#D8CC98)"><!-- clair2.jpg --></div>
-                <p class="polaroid-caption">Com os netos</p>
+                <div
+                  class="polaroid-img"
+                  style="background: linear-gradient(135deg, #eee0b8, #d8cc98)"
+                ></div>
+                <p class="polaroid-caption">Família</p>
               </div>
               <div class="polaroid rotate-neg-sm">
-                <div class="polaroid-img" style="background:linear-gradient(135deg,#EAD8A8,#D4C490)"><!-- clair3.jpg --></div>
-                <p class="polaroid-caption">A matriarca da família</p>
+                <div
+                  class="polaroid-img"
+                  style="background: linear-gradient(135deg, #ead8a8, #d4c490)"
+                ></div>
+                <p class="polaroid-caption">Recordações</p>
               </div>
               <div class="polaroid rotate-pos-sm">
-                <div class="polaroid-img" style="background:linear-gradient(135deg,#F0E4BC,#DCC8A0)"><!-- clair4.jpg --></div>
+                <div
+                  class="polaroid-img"
+                  style="background: linear-gradient(135deg, #f0e4bc, #dcc8a0)"
+                ></div>
                 <p class="polaroid-caption">Sempre sorrindo</p>
               </div>
             </div>
@@ -97,42 +109,94 @@
       </section>
 
       <!-- ══════════════════════════════════
-           ANA
+           VÓ DINA
       ══════════════════════════════════ -->
       <section
-        id="ana"
+        id="vo-dina"
+        class="tribute-section tribute-section--alt"
+        style="--accent: #a0789c; --accent-light: #e8d4e4; --accent-bg: #fdf8fc"
+      >
+        <div class="container">
+          <div class="tribute-inner reveal">
+            <div class="tribute-gallery" data-person="vo-dina">
+              <div class="polaroid rotate-pos">
+                <div
+                  class="polaroid-img"
+                  style="background: linear-gradient(135deg, #eed8ec, #d8b8d4)"
+                ></div>
+                <p class="polaroid-caption">Alegria</p>
+              </div>
+              <div class="polaroid rotate-neg">
+                <div
+                  class="polaroid-img"
+                  style="background: linear-gradient(135deg, #e4ccde, #cca8c8)"
+                ></div>
+                <p class="polaroid-caption">Com a família</p>
+              </div>
+              <div class="polaroid rotate-neg-sm">
+                <div
+                  class="polaroid-img"
+                  style="background: linear-gradient(135deg, #ead4e8, #d0b4cc)"
+                ></div>
+                <p class="polaroid-caption">Momentos especiais</p>
+              </div>
+              <div class="polaroid rotate-pos-sm">
+                <div
+                  class="polaroid-img"
+                  style="background: linear-gradient(135deg, #f0dcee, #d8c0d8)"
+                ></div>
+                <p class="polaroid-caption">Carinho</p>
+              </div>
+            </div>
+            <div class="tribute-text">
+              <p class="chapter-label">Capítulo II</p>
+              <h2>Vó Dina</h2>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════════════════
+           ANA CLAUDIA
+      ══════════════════════════════════ -->
+      <section
+        id="ana-claudia"
         class="tribute-section"
-        style="--accent:#C4837A; --accent-light:#F0D0CC; --accent-bg:#FDF8F7;"
+        style="--accent: #c4837a; --accent-light: #f0d0cc; --accent-bg: #fdf8f7"
       >
         <div class="container">
           <div class="tribute-inner reveal">
             <div class="tribute-text">
-              <p class="chapter-label">Capítulo II</p>
-              <h2>Ana</h2>
-              <div class="recados">
-                <!-- Adicione um .recado-card por filho -->
-                <div class="recado-card">
-                  <p class="recado-text">Escreva aqui o recado para a Ana.</p>
-                  <p class="recado-author">— Nome do filho</p>
-                </div>
-              </div>
+              <p class="chapter-label">Capítulo III</p>
+              <h2>Ana Claudia</h2>
             </div>
-            <div class="tribute-gallery">
-              <!-- Substitua os comentários pelos nomes reais dos arquivos de foto -->
+            <div class="tribute-gallery" data-person="ana-claudia">
               <div class="polaroid rotate-neg">
-                <div class="polaroid-img" style="background:linear-gradient(135deg,#F5DDD8,#E0BCB6)"><!-- ana1.jpg --></div>
+                <div
+                  class="polaroid-img"
+                  style="background: linear-gradient(135deg, #f5ddd8, #e0bcb6)"
+                ></div>
                 <p class="polaroid-caption">Um momento especial</p>
               </div>
               <div class="polaroid rotate-pos">
-                <div class="polaroid-img" style="background:linear-gradient(135deg,#F0D5D0,#DDADA7)"><!-- ana2.jpg --></div>
-                <p class="polaroid-caption">Com os filhos</p>
+                <div
+                  class="polaroid-img"
+                  style="background: linear-gradient(135deg, #f0d5d0, #ddada7)"
+                ></div>
+                <p class="polaroid-caption">Família</p>
               </div>
               <div class="polaroid rotate-neg-sm">
-                <div class="polaroid-img" style="background:linear-gradient(135deg,#ECC8C4,#D8A8A4)"><!-- ana3.jpg --></div>
+                <div
+                  class="polaroid-img"
+                  style="background: linear-gradient(135deg, #ecc8c4, #d8a8a4)"
+                ></div>
                 <p class="polaroid-caption">Uma memória linda</p>
               </div>
               <div class="polaroid rotate-pos-sm">
-                <div class="polaroid-img" style="background:linear-gradient(135deg,#F5E0DC,#E8C8C4)"><!-- ana4.jpg --></div>
+                <div
+                  class="polaroid-img"
+                  style="background: linear-gradient(135deg, #f5e0dc, #e8c8c4)"
+                ></div>
                 <p class="polaroid-caption">Sempre sorrindo</p>
               </div>
             </div>
@@ -146,38 +210,43 @@
       <section
         id="leticia"
         class="tribute-section tribute-section--alt"
-        style="--accent:#9B8EC4; --accent-light:#DDD8F0; --accent-bg:#FAF9FE;"
+        style="--accent: #9b8ec4; --accent-light: #ddd8f0; --accent-bg: #faf9fe"
       >
         <div class="container">
           <div class="tribute-inner reveal">
-            <div class="tribute-gallery">
+            <div class="tribute-gallery" data-person="leticia">
               <div class="polaroid rotate-pos">
-                <div class="polaroid-img" style="background:linear-gradient(135deg,#E8E4F5,#D0C8EC)"><!-- leticia1.jpg --></div>
+                <div
+                  class="polaroid-img"
+                  style="background: linear-gradient(135deg, #e8e4f5, #d0c8ec)"
+                ></div>
                 <p class="polaroid-caption">Amor sem fim</p>
               </div>
               <div class="polaroid rotate-neg">
-                <div class="polaroid-img" style="background:linear-gradient(135deg,#DDD8F0,#C8C0E4)"><!-- leticia2.jpg --></div>
+                <div
+                  class="polaroid-img"
+                  style="background: linear-gradient(135deg, #ddd8f0, #c8c0e4)"
+                ></div>
                 <p class="polaroid-caption">Nossa família</p>
               </div>
               <div class="polaroid rotate-neg-sm">
-                <div class="polaroid-img" style="background:linear-gradient(135deg,#E4E0F5,#CCCAE0)"><!-- leticia3.jpg --></div>
+                <div
+                  class="polaroid-img"
+                  style="background: linear-gradient(135deg, #e4e0f5, #cccae0)"
+                ></div>
                 <p class="polaroid-caption">Momentos únicos</p>
               </div>
               <div class="polaroid rotate-pos-sm">
-                <div class="polaroid-img" style="background:linear-gradient(135deg,#EAE6F8,#D4D0F0)"><!-- leticia4.jpg --></div>
+                <div
+                  class="polaroid-img"
+                  style="background: linear-gradient(135deg, #eae6f8, #d4d0f0)"
+                ></div>
                 <p class="polaroid-caption">Sempre juntos</p>
               </div>
             </div>
             <div class="tribute-text">
-              <p class="chapter-label">Capítulo III</p>
+              <p class="chapter-label">Capítulo IV</p>
               <h2>Letícia</h2>
-              <div class="recados">
-                <!-- Adicione um .recado-card por filho -->
-                <div class="recado-card">
-                  <p class="recado-text">Escreva aqui o recado para a Letícia.</p>
-                  <p class="recado-author">— Nome do filho</p>
-                </div>
-              </div>
             </div>
           </div>
         </div>
@@ -189,36 +258,41 @@
       <section
         id="patricia"
         class="tribute-section"
-        style="--accent:#7D9B76; --accent-light:#C8DEC4; --accent-bg:#F5FAF4;"
+        style="--accent: #7d9b76; --accent-light: #c8dec4; --accent-bg: #f5faf4"
       >
         <div class="container">
           <div class="tribute-inner reveal">
             <div class="tribute-text">
-              <p class="chapter-label">Capítulo IV</p>
+              <p class="chapter-label">Capítulo V</p>
               <h2>Patrícia</h2>
-              <div class="recados">
-                <!-- Adicione um .recado-card por filho -->
-                <div class="recado-card">
-                  <p class="recado-text">Escreva aqui o recado para a Patrícia.</p>
-                  <p class="recado-author">— Nome do filho</p>
-                </div>
-              </div>
             </div>
-            <div class="tribute-gallery">
+            <div class="tribute-gallery" data-person="patricia">
               <div class="polaroid rotate-neg">
-                <div class="polaroid-img" style="background:linear-gradient(135deg,#D8EDD4,#BCDBBC)"><!-- patricia1.jpg --></div>
+                <div
+                  class="polaroid-img"
+                  style="background: linear-gradient(135deg, #d8edd4, #bcdbbc)"
+                ></div>
                 <p class="polaroid-caption">Momentos de alegria</p>
               </div>
               <div class="polaroid rotate-pos">
-                <div class="polaroid-img" style="background:linear-gradient(135deg,#C8E0C4,#AACCAA)"><!-- patricia2.jpg --></div>
+                <div
+                  class="polaroid-img"
+                  style="background: linear-gradient(135deg, #c8e0c4, #aaccaa)"
+                ></div>
                 <p class="polaroid-caption">Com a família</p>
               </div>
               <div class="polaroid rotate-neg-sm">
-                <div class="polaroid-img" style="background:linear-gradient(135deg,#D4E8D0,#B8D8B4)"><!-- patricia3.jpg --></div>
+                <div
+                  class="polaroid-img"
+                  style="background: linear-gradient(135deg, #d4e8d0, #b8d8b4)"
+                ></div>
                 <p class="polaroid-caption">Recordações</p>
               </div>
               <div class="polaroid rotate-pos-sm">
-                <div class="polaroid-img" style="background:linear-gradient(135deg,#CCDEC8,#B0D0AC)"><!-- patricia4.jpg --></div>
+                <div
+                  class="polaroid-img"
+                  style="background: linear-gradient(135deg, #ccdec8, #b0d0ac)"
+                ></div>
                 <p class="polaroid-caption">Felicidade</p>
               </div>
             </div>
@@ -232,38 +306,43 @@
       <section
         id="simone"
         class="tribute-section tribute-section--alt"
-        style="--accent:#C8714A; --accent-light:#F0CABB; --accent-bg:#FEF8F5;"
+        style="--accent: #c8714a; --accent-light: #f0cabb; --accent-bg: #fef8f5"
       >
         <div class="container">
           <div class="tribute-inner reveal">
-            <div class="tribute-gallery">
+            <div class="tribute-gallery" data-person="simone">
               <div class="polaroid rotate-neg">
-                <div class="polaroid-img" style="background:linear-gradient(135deg,#F5DDD0,#E0C0AC)"><!-- simone1.jpg --></div>
-                <p class="polaroid-caption">Força e alegria</p>
+                <div
+                  class="polaroid-img"
+                  style="background: linear-gradient(135deg, #f5ddd0, #e0c0ac)"
+                ></div>
+                <p class="polaroid-caption">Alegria</p>
               </div>
               <div class="polaroid rotate-pos">
-                <div class="polaroid-img" style="background:linear-gradient(135deg,#EED0BC,#D8B4A0)"><!-- simone2.jpg --></div>
-                <p class="polaroid-caption">Com quem ama</p>
+                <div
+                  class="polaroid-img"
+                  style="background: linear-gradient(135deg, #eed0bc, #d8b4a0)"
+                ></div>
+                <p class="polaroid-caption">Amor</p>
               </div>
               <div class="polaroid rotate-pos-sm">
-                <div class="polaroid-img" style="background:linear-gradient(135deg,#F0CABB,#D8B0A0)"><!-- simone3.jpg --></div>
+                <div
+                  class="polaroid-img"
+                  style="background: linear-gradient(135deg, #f0cabb, #d8b0a0)"
+                ></div>
                 <p class="polaroid-caption">Memórias eternas</p>
               </div>
               <div class="polaroid rotate-neg-sm">
-                <div class="polaroid-img" style="background:linear-gradient(135deg,#F5D8C8,#E0BCB0)"><!-- simone4.jpg --></div>
-                <p class="polaroid-caption">Sorriso que aquece</p>
+                <div
+                  class="polaroid-img"
+                  style="background: linear-gradient(135deg, #f5d8c8, #e0bcb0)"
+                ></div>
+                <p class="polaroid-caption">Felicidade</p>
               </div>
             </div>
             <div class="tribute-text">
-              <p class="chapter-label">Capítulo V</p>
+              <p class="chapter-label">Capítulo VI</p>
               <h2>Simone</h2>
-              <div class="recados">
-                <!-- Adicione um .recado-card por filho -->
-                <div class="recado-card">
-                  <p class="recado-text">Escreva aqui o recado para a Simone.</p>
-                  <p class="recado-author">— Nome do filho</p>
-                </div>
-              </div>
             </div>
           </div>
         </div>
@@ -275,52 +354,133 @@
       <section id="uniao" class="togetherness-section">
         <div class="container">
           <div class="section-header reveal">
-            <p class="chapter-label" style="text-align:center;">Epílogo</p>
+            <p class="chapter-label" style="text-align: center">Epílogo</p>
             <h2 class="section-title">Nossa União</h2>
-            <p class="section-subtitle">Porque as melhores recordações são aquelas vividas juntos.</p>
+            <p class="section-subtitle">
+              Porque as melhores recordações são aquelas vividas juntos.
+            </p>
           </div>
-          <div class="togetherness-grid reveal">
-            <!-- Substitua os estilos inline por: <img src="familia-reunida.jpg" alt="..."> -->
+          <div class="togetherness-grid reveal" data-person="familia">
             <div class="t-photo t-photo--tall">
-              <div class="t-photo-inner" style="background:linear-gradient(145deg,#E8D9C0,#D4C8A8)"></div>
+              <div
+                class="t-photo-inner"
+                style="background: linear-gradient(145deg, #e8d9c0, #d4c8a8)"
+              ></div>
               <p class="t-caption">Todos juntos</p>
             </div>
             <div class="t-photo">
-              <div class="t-photo-inner" style="background:linear-gradient(145deg,#DDD0B8,#C8BC98)"></div>
+              <div
+                class="t-photo-inner"
+                style="background: linear-gradient(145deg, #ddd0b8, #c8bc98)"
+              ></div>
               <p class="t-caption">Celebrações</p>
             </div>
             <div class="t-photo">
-              <div class="t-photo-inner" style="background:linear-gradient(145deg,#E4D8C0,#D0C8A4)"></div>
-              <p class="t-caption">Almoços em família</p>
-            </div>
-            <div class="t-photo t-photo--wide">
-              <div class="t-photo-inner" style="background:linear-gradient(145deg,#D8CEB8,#C4B898)"></div>
-              <p class="t-caption">As raízes que nos unem</p>
-            </div>
-            <div class="t-photo">
-              <div class="t-photo-inner" style="background:linear-gradient(145deg,#E0D4B8,#CCBEA0)"></div>
-              <p class="t-caption">Momentos únicos</p>
-            </div>
-            <div class="t-photo">
-              <div class="t-photo-inner" style="background:linear-gradient(145deg,#DCD0B0,#C8BA98)"></div>
+              <div
+                class="t-photo-inner"
+                style="background: linear-gradient(145deg, #e4d8c0, #d0c8a4)"
+              ></div>
               <p class="t-caption">Recordações</p>
             </div>
           </div>
         </div>
       </section>
 
+      <!-- ══════════════════════════════════
+           GALERIA COMPLETA
+      ══════════════════════════════════ -->
+      <section id="galeria" class="galeria-section">
+        <div class="container">
+          <div class="section-header reveal">
+            <p class="chapter-label" style="text-align: center">Memórias</p>
+            <h2 class="section-title">Galeria Completa</h2>
+            <p class="section-subtitle">
+              Todos os momentos, para sempre guardados.
+            </p>
+            <button id="slideshow-btn" class="slideshow-trigger">▶ Apresentação</button>
+          </div>
+          <div class="galeria-grid" id="galeria-grid"></div>
+        </div>
+      </section>
     </main>
+
+    <!-- ── LIGHTBOX ── -->
+    <div
+      id="lightbox"
+      class="lightbox"
+      aria-hidden="true"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Foto ampliada"
+    >
+      <button class="lightbox-close" id="lightbox-close" aria-label="Fechar">
+        ✕
+      </button>
+      <button
+        class="lightbox-prev"
+        id="lightbox-prev"
+        aria-label="Foto anterior"
+      >
+        &#8249;
+      </button>
+      <button
+        class="lightbox-next"
+        id="lightbox-next"
+        aria-label="Próxima foto"
+      >
+        &#8250;
+      </button>
+      <div class="lightbox-img-wrap" id="lightbox-img-wrap">
+        <img id="lightbox-img" src="" alt="" />
+      </div>
+    </div>
+
+    <!-- ── SLIDESHOW ── -->
+    <div
+      id="slideshow"
+      aria-hidden="true"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Apresentação de fotos"
+    >
+      <button id="slideshow-close" aria-label="Fechar">✕</button>
+      <div id="slideshow-img-wrap">
+        <img id="slideshow-img" src="" alt="" />
+      </div>
+      <p id="slideshow-counter"></p>
+      <div class="slideshow-controls">
+        <button id="slideshow-prev" aria-label="Foto anterior">&#8249;</button>
+        <button id="slideshow-play-pause" aria-label="Pausar"></button>
+        <button id="slideshow-next" aria-label="Próxima foto">&#8250;</button>
+      </div>
+    </div>
+
+    <!-- ── ÁUDIO ── -->
+    <audio id="bg-audio" loop preload="none">
+      <source src="musica.mp3" type="audio/mpeg" />
+    </audio>
+    <button id="audio-toggle" aria-label="Tocar música" title="Música">
+      ♪
+    </button>
 
     <!-- ── VOLTAR AO TOPO ── -->
     <button id="back-to-top" aria-label="Voltar ao topo">♥</button>
 
     <!-- ── RODAPÉ ── -->
+
     <footer>
       <div class="footer-inner">
-        <p class="footer-title">Vó Clair · Ana · Letícia · Patrícia · Simone</p>
-        <p class="footer-sub">Feito com todo o amor do mundo · Dia das Mães 2026</p>
+        <p class="footer-title">
+          Vó Clair · Vó Dina · Ana Claudia · Letícia · Patrícia · Simone
+        </p>
+        <p class="footer-sub">
+          Feito com todo o amor do mundo · Dia das Mães 2026
+        </p>
       </div>
     </footer>
+
+    <!-- ── FUNDO ANIMADO (fotos /geral + palavras) ── -->
+    <div id="geral-bg" aria-hidden="true"></div>
 
     <script src="script.js"></script>
   </body>
